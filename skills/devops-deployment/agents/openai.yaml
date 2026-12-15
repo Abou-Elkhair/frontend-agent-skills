@@ -1,0 +1,4 @@
+interface:
+  display_name: "DevOps & Deployment"
+  short_description: "Prepare previews, verify releases and plan recovery"
+  default_prompt: "Use $devops-deployment to deploy an isolated preview and verify its main routes."

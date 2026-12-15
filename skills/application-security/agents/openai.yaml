@@ -1,0 +1,4 @@
+interface:
+  display_name: "Application Security"
+  short_description: "Review defensive controls and verify authorized behavior"
+  default_prompt: "Use $application-security to review the permission matrix and improve defensive controls."

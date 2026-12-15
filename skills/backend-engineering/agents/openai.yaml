@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Engineering"
+  short_description: "Build typed APIs, permissions and reliable business logic"
+  default_prompt: "Use $backend-engineering to implement the review decision API and tests."

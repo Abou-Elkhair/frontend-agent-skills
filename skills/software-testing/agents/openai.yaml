@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Testing"
+  short_description: "Verify behavior, UX parity and regressions with evidence"
+  default_prompt: "Use $software-testing to verify the highest-risk journeys in both locales."

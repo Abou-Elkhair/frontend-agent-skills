@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Architecture"
+  short_description: "Choose a maintainable stack and document tradeoffs"
+  default_prompt: "Use $software-architecture to select an architecture for this approved product."

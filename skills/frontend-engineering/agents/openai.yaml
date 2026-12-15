@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Engineering"
+  short_description: "Implement approved UI with responsive RTL and LTR states"
+  default_prompt: "Use $frontend-engineering to implement the approved gallery in Arabic and English."

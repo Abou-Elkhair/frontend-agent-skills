@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full-Stack Engineer"
+  short_description: "Take approved UX from requirements to a verified preview"
+  default_prompt: "Use $fullstack-engineer to build this approved UX and prepare a tested preview."

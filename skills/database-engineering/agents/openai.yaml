@@ -1,0 +1,4 @@
+interface:
+  display_name: "Database Engineering"
+  short_description: "Model data and ship reversible, tested migrations"
+  default_prompt: "Use $database-engineering to design a compatible migration for revision history."

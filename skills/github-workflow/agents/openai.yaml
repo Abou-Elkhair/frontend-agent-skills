@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Workflow"
+  short_description: "Sync branches, commit scoped work and verify GitHub pushes"
+  default_prompt: "Use $github-workflow to prepare a feature branch and push only the approved changes."
